@@ -1,0 +1,24 @@
+{
+	"author": {
+		"email": "goodheropl@gmail.com",
+		"name": "Rafał Majewski",
+		"url": "https://github.com/rafal-majewski"
+	},
+	"bugs": {
+		"url": "https://github.com/native-typescript/stringifying-zod-issues/issues"
+	},
+	"description": "A stringifying Zod issues library for better error messages.",
+	"engines": {
+		"node": ">=26.9.0",
+		"npm": ">=11.19.1"
+	},
+	"homepage": "https://github.com/native-typescript/stringifying-zod-issues#readme",
+	"name": "@native-typescript/stringifying-zod-issues",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/native-typescript/stringifying-zod-issues.git"
+	},
+	"scripts": {},
+	"type": "module",
+	"version": "8.0.0"
+}
