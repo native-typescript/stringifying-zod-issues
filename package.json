@@ -13,7 +13,7 @@
 	"description": "A stringifying Zod issues library for better error messages.",
 	"devDependencies": {
 		"@commitlint/cli": "21.2.3",
-		"@commitlint/types": "21.2.3",
+		"@commitlint/types": "21.3.0",
 		"@native-typescript/loader-of-typescript-for-node-js": "5.0.0",
 		"@release-it/conventional-changelog": "12.0.2",
 		"@stylistic/eslint-plugin": "5.10.0",
