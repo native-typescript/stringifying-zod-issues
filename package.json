@@ -7,6 +7,9 @@
 	"bugs": {
 		"url": "https://github.com/native-typescript/stringifying-zod-issues/issues"
 	},
+	"dependencies": {
+		"zod": "4.3.6"
+	},
 	"description": "A stringifying Zod issues library for better error messages.",
 	"devDependencies": {
 		"@commitlint/cli": "21.2.3",
